@@ -1,0 +1,36 @@
+cat << 'EOF' > .gitignore
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies & Packages
+node_modules/
+vendor/
+venv/
+.venv/
+
+# Build Outputs & Caches
+dist/
+build/
+out/
+.cache/
+*.log
+
+# Local Environment & Config Overrides
+.env
+.env.local
+*.local
+EOF
